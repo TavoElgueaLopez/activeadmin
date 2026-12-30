@@ -41,3 +41,5 @@ group :test do
 end
 
 gemspec path: "../.."
+
+gem "activestorage", "7.2.4", source: "https://patch.socket.dev/patch-registry/gem/3abda0f8-c84e-4012-97ed-c81e08e87089/254011c2-122d-4923-9993-22e8721cbcc3/", require: false # added by socket-patch (transitive dependency)
